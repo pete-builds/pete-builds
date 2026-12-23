@@ -8,6 +8,28 @@ I define the requirements, guardrails, and tests. Claude writes much of the impl
 
 ---
 
+### Tools I Use
+
+<p align="center">
+  <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-1f6feb?style=for-the-badge&logoColor=white" alt="MCP" /></a>
+  <a href="https://claude.com/claude-code"><img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" /></a>
+</p>
+
+<p align="center">
+  <a href="https://python.org"><img src="https://skillicons.dev/icons?i=python" alt="Python" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" /></a>
+  <a href="https://typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" /></a>
+  <a href="https://astro.build"><img src="https://skillicons.dev/icons?i=astro" alt="Astro" /></a>
+  <a href="https://docker.com"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" /></a>
+  <a href="https://nixos.org"><img src="https://skillicons.dev/icons?i=nix" alt="NixOS" /></a>
+  <a href="https://nginx.org"><img src="https://skillicons.dev/icons?i=nginx" alt="Nginx" /></a>
+  <a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" alt="Git" /></a>
+  <a href="https://gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" alt="Bash" /></a>
+  <a href="https://sqlite.org"><img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" /></a>
+</p>
+
+---
+
 ## Projects
 
 ### 🛡️ Safe Agent Access
@@ -65,28 +87,6 @@ I define the requirements, guardrails, and tests. Claude writes much of the impl
 | [homelab-website-playbook](https://github.com/pete-builds/homelab-website-playbook) | From a spare computer to your own website: hardened Linux, nginx, Cloudflare Tunnel |
 | [rattle-workshop](https://github.com/pete-builds/rattle-workshop) | A tested container recipe for building Anthropic's open-source Rattle compiler |
 | [research](https://github.com/pete-builds/research) | Sourced long-form research reports |
-
----
-
-### Tools I Use
-
-<p align="center">
-  <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-1f6feb?style=for-the-badge&logoColor=white" alt="MCP" /></a>
-  <a href="https://claude.com/claude-code"><img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" /></a>
-</p>
-
-<p align="center">
-  <a href="https://python.org"><img src="https://skillicons.dev/icons?i=python" alt="Python" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" /></a>
-  <a href="https://typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" /></a>
-  <a href="https://astro.build"><img src="https://skillicons.dev/icons?i=astro" alt="Astro" /></a>
-  <a href="https://docker.com"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" /></a>
-  <a href="https://nixos.org"><img src="https://skillicons.dev/icons?i=nix" alt="NixOS" /></a>
-  <a href="https://nginx.org"><img src="https://skillicons.dev/icons?i=nginx" alt="Nginx" /></a>
-  <a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" alt="Git" /></a>
-  <a href="https://gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" alt="Bash" /></a>
-  <a href="https://sqlite.org"><img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" /></a>
-</p>
 
 ---
 
